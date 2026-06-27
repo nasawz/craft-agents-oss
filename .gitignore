@@ -72,3 +72,6 @@ credentials.enc
 # act (local GitHub Actions runner)
 .secrets
 .actrc
+
+# Craft Agent local data (sessions, credentials, config)
+.craft-agent-dev/
